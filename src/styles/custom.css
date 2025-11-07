@@ -1,0 +1,107 @@
+
+
+:root {
+  --primary-color: #9b59b6; 
+  --secondary-color: #8e44ad;
+  --background-color: #1c1c1c; 
+  --text-color: #ecf0f1;
+  --card-background: #2c2c2c;
+  --border-color: #3a3a3a;
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-family: 'Open Sans', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+}
+
+.bg-dark {
+  background-color: #121212 !important;
+}
+
+.navbar {
+  box-shadow: 0 4px 12px 0 rgba(0,0,0,0.05);
+}
+
+.navbar-brand, .nav-link {
+  color: var(--text-color) !important;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: var(--primary-color) !important;
+}
+
+.hero-section {
+  background: linear-gradient(45deg, #34495e, #2c3e50);
+  color: white;
+  padding: 150px 0;
+  text-align: center;
+}
+
+.hero-section .display-4 {
+  font-size: 3.5rem;
+  font-weight: 700;
+}
+
+.hero-section .lead {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--secondary-color);
+  border-color: var(--secondary-color);
+}
+
+section {
+  padding: 80px 0;
+}
+
+.bg-light {
+  background-color: #222222 !important;
+}
+
+.card {
+  background-color: var(--card-background);
+  border: 1px solid var(--border-color);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.card-title {
+  color: var(--primary-color);
+}
+
+.badge.pill {
+  background-color: var(--primary-color) !important;
+  font-size: 1rem;
+  padding: 0.8em 1.2em !important;
+}
+
+.skill-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  color: var(--primary-color);
+  transition: transform 0.3s ease;
+}
+
+.skill-icon:hover {
+  transform: scale(1.1);
+}
+
